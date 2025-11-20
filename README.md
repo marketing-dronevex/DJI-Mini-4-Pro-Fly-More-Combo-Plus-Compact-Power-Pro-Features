@@ -1,2 +1,5 @@
-# DJI-Mini-4-Pro-Fly-More-Combo-Plus-Compact-Power-Pro-Features
-The DJI Mini 4 Pro Fly More Combo Plus with DJI RC2 blends pro-grade imaging with a compact, lightweight design under 249g, making it exceptionally portable and regulation-friendly. 
+DJI Mini 4 Pro Fly More Combo Plus: Compact Power, Pro Features
+
+The DJI Mini 4 Pro Fly More Combo Plus with DJI RC2 blends pro-grade imaging with a compact, lightweight design under 249g, making it exceptionally portable and regulation-friendly. It sports a 1/1.3" 48MP CMOS sensor capable of shooting stunning 4K/60fps HDR True Vertical videos and vibrant 12MP stills with 10-bit D-Log M/HLG color for cinematic quality. The drone features advanced omnidirectional obstacle sensing, ActiveTrack 360°, Hyperlapse, multiple panorama modes, and leverages DJI’s O4 transmission system to provide reliable 1080p/60fps video feed up to 20 km. It supports 45 minutes flight time per battery, stable hovering thanks to vision and GNSS sensors, and includes the responsive DJI RC 2 controller with a bright 5.5-inch built-in display. Perfect for creators seeking professional aerial content on the go, the Mini 4 Pro Fly More Combo Plus is a versatile filmmaking tool.  
+Explore more: [https://dronevex.in/product/dji-mini-4-pro-fly-more-combo-plus-dji-rc2/](https://dronevex.in/product/dji-mini-4-pro-fly-more-combo-plus-dji-rc2/)
+
